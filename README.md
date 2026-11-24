@@ -1,6 +1,6 @@
 # myko.n0rdy.foo
 
-One page, no build: `index.html`, the avatar, four product icons, two self-hosted typefaces (Bricolage Grotesque for the page, Caveat for the
+One page, no build: `index.html`, the avatar, five product icons, two self-hosted typefaces (Bricolage Grotesque for the page, Caveat for the
 footer quote, both SIL OFL, licence in `assets/fonts/OFL.txt`). Served by GitHub Pages from the `main` branch root.
 
 ## Deploy
